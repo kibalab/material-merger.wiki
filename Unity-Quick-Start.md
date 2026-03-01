@@ -44,9 +44,7 @@
 
 자세한 의미는 [Material Plan Guide](Material-Plan-Guide)를 참고하세요.
 
-이미지 파일명: `images/unity-quick-start/step5-group-and-property-edit.png`
-
-![한 그룹을 펼쳐서 프로퍼티 테이블에서 Action과 Target을 조정하는 화면](images/unity-quick-start/step5-group-and-property-edit.png)
+<img width="1468" src="https://github.com/user-attachments/assets/55df8a92-e494-4095-b59d-24d4e4b241e3" />
 
 ## 6. Build & Apply
 
