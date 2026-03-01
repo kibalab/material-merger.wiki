@@ -2,30 +2,32 @@
 
 # Welcome to Material Merger Wiki
 
-Material Merger는 Unity에서 여러 머티리얼/텍스처를 **계획적으로 병합**해 아틀라스 기반으로 정리하는 에디터 도구입니다.
+[English](Welcome) | [한국어](Welcome-KO) | [日本語](Welcome-JA)
 
-- Unity 일반 프로젝트에서 머티리얼 정리와 관리 단순화에 사용할 수 있습니다.
-- VRChat 아바타 프로젝트에서는 NDMF 연동으로 빌드 시 자동 병합 흐름을 구성할 수 있습니다.
+Material Merger is a Unity Editor tool that merges multiple materials/textures into an atlas-based workflow.
 
-## 누구를 위한 문서인가요?
+- Useful for material organization and reduction in general Unity projects.
+- Designed to support VRChat avatar pipelines, including NDMF build integration.
 
-### Unity 사용자 (기본)
+## Who Is This For?
 
-- 머티리얼 그룹 스캔
-- 그룹별 머지 플랜 편집
-- 아틀라스 생성 + 씬 적용
+### Unity Users (Primary)
 
-먼저 [Unity Quick Start](Unity-Quick-Start)를 읽는 것을 권장합니다.
+- Scan material groups
+- Edit merge plans per group
+- Build atlases and apply to the scene
 
-### VRChat 사용자 (별도 가이드)
+Start with [Unity Quick Start](Unity-Quick-Start).
 
-VRChat에서 바로 적용 가능한 절차는 [VRChat Guide](VRChat-Guide)에 정리되어 있습니다.
+### VRChat Users
 
-- `MaterialMergeProfile` 컴포넌트 기반 설정
-- NDMF 자동 병합 옵션
-- 빌드 단계에서의 동작 방식
+See [VRChat Guide](VRChat-Guide).
 
-## 빠른 링크
+- `MaterialMergeProfile` based setup
+- NDMF auto-merge options
+- Build-time behavior
+
+## Quick Links
 
 1. [Installation](Installation)
 2. [Unity Quick Start](Unity-Quick-Start)
@@ -34,24 +36,24 @@ VRChat에서 바로 적용 가능한 절차는 [VRChat Guide](VRChat-Guide)에 �
 5. [Troubleshooting](Troubleshooting)
 6. [Screenshot Checklist](Screenshot-Checklist)
 
-## 핵심 개념
+## Core Concepts
 
-| 개념 | 설명 |
+| Concept | Description |
 | --- | --- |
-| Root | 스캔/적용 대상 GameObject 루트 |
-| Material Plan(Group) | 같은 기준(셰이더/키워드/렌더큐/투명도)으로 묶인 머티리얼 그룹 |
-| Property Action | 각 셰이더 프로퍼티에 대해 아틀라싱/굽기/리셋 여부를 지정하는 규칙 |
-| Build & Apply | 아틀라스/머티리얼/메시 에셋 생성 후 씬 렌더러에 반영 |
+| Root | Target GameObject root for scan/apply |
+| Material Plan (Group) | Grouped materials by shader/keywords/render queue/transparency |
+| Property Action | Per-shader-property atlas/bake/reset rule |
+| Build & Apply | Generate atlas/material/mesh assets and apply to renderers |
 
-## 도구 열기
+## Open Tool
 
-- Unity 메뉴: `K13A > Material Merger`
-- UI 언어: 한국어 / English / 日本語 전환 지원
+- Unity menu: `K13A > Material Merger`
+- UI languages: Korean / English / Japanese
 
-## 이미지 삽입 위치
+## Screenshots
 
-### 1) 메인 창 전체 구성
-<img width="1174" src="https://github.com/user-attachments/assets/2df205ae-0e29-404a-8086-498f5fbdd4cf" />
+### Main window overview
+<img width="1174" alt="Material Merger main window with Root, Scan, Build and Apply, and plan list" src="https://github.com/user-attachments/assets/2df205ae-0e29-404a-8086-498f5fbdd4cf" />
 
-### 2) 스캔 후 그룹 목록 예시
-<img width="1171" src="https://github.com/user-attachments/assets/ca9c667c-f48b-4e0e-a05c-25e60de529fb" />
+### Scan result group list
+<img width="1171" alt="Scan result showing multiple material groups with page and multi-material indicators" src="https://github.com/user-attachments/assets/ca9c667c-f48b-4e0e-a05c-25e60de529fb" />

@@ -1,64 +1,66 @@
 # Unity Quick Start
 
-이 문서는 Unity 사용자를 위한 기본 작업 흐름을 설명합니다.
+[English](Unity-Quick-Start) | [한국어](Unity-Quick-Start-KO) | [日本語](Unity-Quick-Start-JA)
 
-## 1. 창 열기
+This page explains the basic workflow for Unity users.
 
-- 메뉴: `K13A > Material Merger`
+## 1. Open the tool
 
-<img width="221" src="https://github.com/user-attachments/assets/40c1c1f3-8303-413d-8259-6b1159113dc4" />
+- Menu: `K13A > Material Merger`
 
-## 2. Root 지정
+<img width="221" alt="Unity menu path K13A then Material Merger" src="https://github.com/user-attachments/assets/40c1c1f3-8303-413d-8259-6b1159113dc4" />
 
-- `Root` 필드에 스캔/적용 대상 GameObject를 지정합니다.
-- 일반적으로 캐릭터/프리팹의 최상위 루트를 사용합니다.
+## 2. Assign Root
 
-<img width="300" src="https://github.com/user-attachments/assets/01920dbb-6cba-4327-85aa-896eb7ccda52" />
+- Set the target GameObject in the `Root` field.
+- Usually use the top-level character/prefab root.
 
-## 3. Scan 실행
+<img width="300" alt="Root field assigned to target avatar or object" src="https://github.com/user-attachments/assets/01920dbb-6cba-4327-85aa-896eb7ccda52" />
 
-- `Scan` 버튼으로 루트 하위 렌더러/머티리얼을 분석합니다.
-- 스캔 결과는 Material Plan(그룹) 목록으로 표시됩니다.
+## 3. Run Scan
 
-<img width="350" src="https://github.com/user-attachments/assets/72f875cb-4c7e-4082-b6aa-f1703b5dd5b4" />
+- Click `Scan` to analyze renderers/materials under Root.
+- Material Plan groups will be created from the scan.
 
-## 4. 전역 설정 확인
+<img width="350" alt="Scan result with populated group list" src="https://github.com/user-attachments/assets/72f875cb-4c7e-4082-b6aa-f1703b5dd5b4" />
 
-`Global Settings`에서 주요 항목을 먼저 정합니다.
+## 4. Check Global Settings
+
+Configure these first in `Global Settings`.
 
 - Grouping Rules: `Group by Keywords`, `Group by RenderQueue`, `Split Opaque/Transparent`
 - Application Method: `Clone Root on Apply`, `Deactivate Original Root`, `Keep Prefab on Clone`
 - Atlas: `Atlas Size`, `Grid`, `Padding`
-- Policy: `Unresolved Diff Policy`, 필요 시 `Sample Material`
+- Policy: `Unresolved Diff Policy`, optionally `Sample Material`
 
-<img width="685" src="https://github.com/user-attachments/assets/77582eb0-92da-4c0b-8818-7a56357d3385" />
+<img width="685" alt="Global Settings section for grouping, apply method, atlas, and policy" src="https://github.com/user-attachments/assets/77582eb0-92da-4c0b-8818-7a56357d3385" />
 
-## 5. 그룹별 플랜 조정
+## 5. Adjust per-group plan
 
-각 그룹에서 아래를 확인합니다.
+For each group:
 
-- 그룹 활성/비활성
-- Output Material Name
-- 텍스처 프로퍼티 아틀라스 포함 여부
-- 스칼라/색상 프로퍼티의 Bake Mode 및 Target 텍스처
+- Enable/disable group
+- Set output material name
+- Select texture properties for atlasing
+- Set bake mode/target texture for scalar and color properties
 
-자세한 의미는 [Material Plan Guide](Material-Plan-Guide)를 참고하세요.
+See [Material Plan Guide](Material-Plan-Guide) for details.
 
-<img width="1468" src="https://github.com/user-attachments/assets/55df8a92-e494-4095-b59d-24d4e4b241e3" />
+<img width="1468" alt="Expanded group property table with action and target edits" src="https://github.com/user-attachments/assets/55df8a92-e494-4095-b59d-24d4e4b241e3" />
 
 ## 6. Build & Apply
 
-1. `Build & Apply` 클릭
-2. 확인 창에서 실행 대상/스킵 대상 검토
-3. `Execute` 실행
+1. Click `Build & Apply`
+2. Review run/skip groups in confirm window
+3. Click `Execute`
 
-완료 후 생성 로그 경로가 다이얼로그에 표시됩니다.
+After completion, the dialog shows the log asset path.
 
-<img width="885" src="https://github.com/user-attachments/assets/b59bdc0a-b4f5-4649-9a2f-62eb4905bb2d" />
+<img width="885" alt="Build confirmation and completion dialog with log path" src="https://github.com/user-attachments/assets/b59bdc0a-b4f5-4649-9a2f-62eb4905bb2d" />
 
-## 생성 결과(기본)
+## Output (default)
 
-기본 출력 폴더는 `Assets/_Generated/MultiAtlas`입니다.
+Default output folder is `Assets/_Generated/MultiAtlas`.
 
 ```text
 Assets/_Generated/MultiAtlas/
@@ -70,9 +72,9 @@ Assets/_Generated/MultiAtlas/
     <RemappedMesh>.asset
 ```
 
-<img width="182" src="https://github.com/user-attachments/assets/69b93374-5529-4d5d-b2e0-56c317a0ae29" />
+<img width="182" alt="Generated MultiAtlas output folder in Unity Project view" src="https://github.com/user-attachments/assets/69b93374-5529-4d5d-b2e0-56c317a0ae29" />
 
-## 권장 시작 설정
+## Recommended start settings
 
-- 처음에는 `Clone Root on Apply`를 켜고 테스트합니다.
-- 품질/호환성 확인 후 Direct Apply(원본 직접 반영) 사용 여부를 결정합니다.
+- Start with `Clone Root on Apply` enabled.
+- Decide direct apply only after validating quality and compatibility.
