@@ -24,9 +24,3 @@
 3. 세부 튜닝: [Material Plan Guide](Material-Plan-Guide-KO)
 4. VRChat 적용: [VRChat Guide](VRChat-Guide-KO)
 
-## 스크린샷 작업 안내
-
-- 각 페이지에 `파일명` + `ALT`가 포함된 이미지 자리표시자를 넣었습니다.
-- 스크린샷을 추가할 때는 **ALT 문구는 유지**하고, 해당 파일 경로에 이미지를 배치하면 됩니다.
-- 전체 촬영 목록은 [Screenshot Checklist](Screenshot-Checklist-KO)에서 한 번에 확인할 수 있습니다.
-
