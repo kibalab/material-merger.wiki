@@ -33,26 +33,6 @@ F:\Unity\material-merger\Packages\com.kibalab.materialmerger\package.json
 2. 창이 열리고 `Scan`, `Build & Apply` 버튼이 보이는지 확인
 3. 루트 오브젝트를 지정할 수 있으면 정상
 
-## 이미지 삽입 위치
-
-### 1) Package Manager에서 disk 패키지 추가
-
-파일명: `images/installation/upm-add-from-disk.png`
-
-![Unity Package Manager에서 Add package from disk를 선택하고 package.json을 지정하는 화면](images/installation/upm-add-from-disk.png)
-
-### 2) VCC 레포지토리 등록 또는 패키지 추가
-
-파일명: `images/installation/vcc-repo-or-package.png`
-
-![VRChat Creator Companion에서 KIBA VPM 레포지토리를 추가하거나 Material Merger 패키지를 선택하는 화면](images/installation/vcc-repo-or-package.png)
-
-### 3) 설치 후 Unity 메뉴 확인
-
-파일명: `images/installation/unity-menu-k13a-material-merger.png`
-
-![Unity 상단 메뉴에서 K13A 하위에 Material Merger 메뉴가 표시되는 화면](images/installation/unity-menu-k13a-material-merger.png)
-
 ## 다음 단계
 
 - Unity 일반 사용: [Unity Quick Start](Unity-Quick-Start)
