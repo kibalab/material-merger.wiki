@@ -17,10 +17,3 @@
 5. [VRChat Guide](VRChat-Guide-KO)
 6. [Troubleshooting](Troubleshooting-KO)
 
-## 추천 읽기 순서
-
-1. 설치 확인: [Installation](Installation-KO)
-2. 기본 사용: [Unity Quick Start](Unity-Quick-Start-KO)
-3. 세부 튜닝: [Material Plan Guide](Material-Plan-Guide-KO)
-4. VRChat 적용: [VRChat Guide](VRChat-Guide-KO)
-
