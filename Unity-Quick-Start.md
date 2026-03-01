@@ -6,27 +6,21 @@
 
 - 메뉴: `K13A > Material Merger`
 
-이미지 파일명: `images/unity-quick-start/step1-open-window.png`
-
-![Unity 메뉴에서 K13A 그리고 Material Merger를 클릭해 창을 여는 화면](images/unity-quick-start/step1-open-window.png)
+<img width="221" src="https://github.com/user-attachments/assets/40c1c1f3-8303-413d-8259-6b1159113dc4" />
 
 ## 2. Root 지정
 
 - `Root` 필드에 스캔/적용 대상 GameObject를 지정합니다.
 - 일반적으로 캐릭터/프리팹의 최상위 루트를 사용합니다.
 
-이미지 파일명: `images/unity-quick-start/step2-select-root.png`
-
-![Material Merger 창의 Root 필드에 대상 아바타 또는 오브젝트 루트를 지정한 화면](images/unity-quick-start/step2-select-root.png)
+<img width="300" src="https://github.com/user-attachments/assets/01920dbb-6cba-4327-85aa-896eb7ccda52" />
 
 ## 3. Scan 실행
 
 - `Scan` 버튼으로 루트 하위 렌더러/머티리얼을 분석합니다.
 - 스캔 결과는 Material Plan(그룹) 목록으로 표시됩니다.
 
-이미지 파일명: `images/unity-quick-start/step3-scan-result.png`
-
-![Scan 버튼 실행 후 그룹 목록이 채워지고 각 그룹의 Page 정보가 나타난 화면](images/unity-quick-start/step3-scan-result.png)
+<img width="350" src="https://github.com/user-attachments/assets/72f875cb-4c7e-4082-b6aa-f1703b5dd5b4" />
 
 ## 4. 전역 설정 확인
 
@@ -37,9 +31,7 @@
 - Atlas: `Atlas Size`, `Grid`, `Padding`
 - Policy: `Unresolved Diff Policy`, 필요 시 `Sample Material`
 
-이미지 파일명: `images/unity-quick-start/step4-global-settings.png`
-
-![Global Settings 영역에서 그룹 규칙, 적용 방식, Atlas, Policy 설정이 한 화면에 보이는 장면](images/unity-quick-start/step4-global-settings.png)
+<img width="685" src="https://github.com/user-attachments/assets/77582eb0-92da-4c0b-8818-7a56357d3385" />
 
 ## 5. 그룹별 플랜 조정
 
@@ -64,9 +56,7 @@
 
 완료 후 생성 로그 경로가 다이얼로그에 표시됩니다.
 
-이미지 파일명: `images/unity-quick-start/step6-build-confirm-and-complete.png`
-
-![Build Confirmation 창과 완료 다이얼로그에서 로그 경로가 표시되는 화면](images/unity-quick-start/step6-build-confirm-and-complete.png)
+<img width="885" src="https://github.com/user-attachments/assets/b59bdc0a-b4f5-4649-9a2f-62eb4905bb2d" />
 
 ## 생성 결과(기본)
 
@@ -82,9 +72,7 @@ Assets/_Generated/MultiAtlas/
     <RemappedMesh>.asset
 ```
 
-이미지 파일명: `images/unity-quick-start/output-folder-structure.png`
-
-![Project 창에서 Assets 하위 MultiAtlas 출력 폴더와 생성된 PNG MAT MESH LOG 에셋이 보이는 화면](images/unity-quick-start/output-folder-structure.png)
+<img width="182" src="https://github.com/user-attachments/assets/69b93374-5529-4d5d-b2e0-56c317a0ae29" />
 
 ## 권장 시작 설정
 
