@@ -23,8 +23,3 @@ This wiki is written primarily for **Unity users**, with a separate guide for VR
 2. Basic workflow: [Unity Quick Start](Unity-Quick-Start)
 3. Fine tuning: [Material Plan Guide](Material-Plan-Guide)
 4. VRChat pipeline: [VRChat Guide](VRChat-Guide)
-
-## Localized Pages
-
-- Korean index: [Home-KO](Home-KO)
-- Japanese index: [Home-JA](Home-JA)
