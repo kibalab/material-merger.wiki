@@ -16,7 +16,6 @@ This wiki is written primarily for **Unity users**, with a separate guide for VR
 4. [Material Plan Guide](Material-Plan-Guide)
 5. [VRChat Guide](VRChat-Guide)
 6. [Troubleshooting](Troubleshooting)
-7. [Screenshot Checklist](Screenshot-Checklist)
 
 ## Recommended Order
 

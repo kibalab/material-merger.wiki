@@ -16,4 +16,3 @@
 4. [Material-Plan-Guide-JA](Material-Plan-Guide-JA)
 5. [VRChat-Guide-JA](VRChat-Guide-JA)
 6. [Troubleshooting-JA](Troubleshooting-JA)
-7. [Screenshot-Checklist-JA](Screenshot-Checklist-JA)

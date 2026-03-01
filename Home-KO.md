@@ -16,7 +16,6 @@
 4. [Material Plan Guide](Material-Plan-Guide-KO)
 5. [VRChat Guide](VRChat-Guide-KO)
 6. [Troubleshooting](Troubleshooting-KO)
-7. [Screenshot Checklist](Screenshot-Checklist-KO)
 
 ## 추천 읽기 순서
 
