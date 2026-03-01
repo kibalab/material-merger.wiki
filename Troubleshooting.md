@@ -24,23 +24,11 @@
 - 툴 하단 `Log Console`에서 단계별 로그 확인
 - 출력 폴더에 `MultiAtlasLog_*.asset` 생성
 
-이미지 파일명: `images/troubleshooting/log-console.png`
-
-![Material Merger 하단 Log Console에서 단계별 Info Warning Error 로그를 확인하는 화면](images/troubleshooting/log-console.png)
-
-## 대표 오류 화면 예시
-
-이미지 파일명: `images/troubleshooting/output-folder-error-dialog.png`
-
-![출력 폴더를 Assets 바깥으로 선택했을 때 Assets 폴더 내부만 가능하다는 에러 다이얼로그 화면](images/troubleshooting/output-folder-error-dialog.png)
-
-이미지 파일명: `images/troubleshooting/sample-material-warning.png`
-
-![Diff Policy를 Sample Material로 설정했지만 샘플 머티리얼이 비어 있어 경고가 표시되는 화면](images/troubleshooting/sample-material-warning.png)
+<img width="892" height="742" alt="image" src="https://github.com/user-attachments/assets/1956a485-3c1c-4125-8121-f730f3da02fd" />
 
 ## 안전한 리셋 방법
 
-1. 출력 폴더(`Assets/_Generated/MultiAtlas` 또는 사용자 지정 폴더) 정리
+1. 출력 폴더(`Assets/_Generated/MultiAtlas` 또는 사용자 지정 폴더) 제거
 2. 대상 루트에서 다시 `Scan`
 3. 최소 설정으로 `Build & Apply` 재검증
 
