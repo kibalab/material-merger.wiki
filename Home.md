@@ -16,10 +16,3 @@ This wiki is written primarily for **Unity users**, with a separate guide for VR
 4. [Material Plan Guide](Material-Plan-Guide)
 5. [VRChat Guide](VRChat-Guide)
 6. [Troubleshooting](Troubleshooting)
-
-## Recommended Order
-
-1. Setup check: [Installation](Installation)
-2. Basic workflow: [Unity Quick Start](Unity-Quick-Start)
-3. Fine tuning: [Material Plan Guide](Material-Plan-Guide)
-4. VRChat pipeline: [VRChat Guide](VRChat-Guide)
