@@ -51,21 +51,7 @@ VRChat에서 바로 적용 가능한 절차는 [VRChat Guide](VRChat-Guide)에 �
 ## 이미지 삽입 위치
 
 ### 1) 메인 창 전체 구성
-
-파일명: `images/welcome/window-overview.png`
-
-![Material Merger 메인 창에서 Root 필드, Scan 버튼, Build & Apply 버튼, 그룹 목록이 함께 보이는 전체 화면](images/welcome/window-overview.png)
+<img width="1174" src="https://github.com/user-attachments/assets/2df205ae-0e29-404a-8086-498f5fbdd4cf" />
 
 ### 2) 스캔 후 그룹 목록 예시
-
-파일명: `images/welcome/scan-result-groups.png`
-
-![Scan 실행 후 Material Plan 그룹이 여러 개 생성되어 Page와 MultiMat 정보가 표시되는 화면](images/welcome/scan-result-groups.png)
-
-### 3) 빌드 확인 창 예시
-
-파일명: `images/welcome/build-confirmation.png`
-
-![Build & Apply 실행 직전 Confirm 창에서 실행 대상 그룹과 스킵 대상 그룹이 함께 표시되는 화면](images/welcome/build-confirmation.png)
-
-> 참고: 문서는 현재 패키지 소스 기준으로 작성되었습니다.
+<img width="1171" src="https://github.com/user-attachments/assets/ca9c667c-f48b-4e0e-a05c-25e60de529fb" />
