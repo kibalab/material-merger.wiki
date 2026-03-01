@@ -6,7 +6,6 @@
 - [Material Plan Guide](Material-Plan-Guide)
 - [VRChat Guide](VRChat-Guide)
 - [Troubleshooting](Troubleshooting)
-- [Screenshot Checklist](Screenshot-Checklist)
 
 ## Languages
 
